@@ -1,76 +1,66 @@
 <div align="center">
 
-# PRASHANT MENARIA
+# Prashant Menaria
+### Computer Science Engineering Student · AI/ML & Full-Stack Developer
 
-### Aspiring AI/ML Engineer · Python Developer · Generative AI
+Building useful software with Python, modern web technologies, data tools, and AI-powered workflows.
 
-*Building practical software, exploring intelligent systems, and learning by shipping.*
-
-<p>
-  <a href="https://mrdebug0.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-FF6B5B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/prashant-menaria-43a7b4320/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/mrdebug0?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" />
-  </a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FF6B5B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mrdebug0.github.io/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prashant-menaria-43a7b4320/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github)](https://github.com/mrdebug0)
 
 </div>
 
 ---
 
-## About Me
+## 👋 About Me
 
-I'm a **Computer Science Engineering student (2027)** focused on Python development, Machine Learning, and Generative AI. I enjoy building practical applications that combine intelligent automation, data processing, and full-stack development.
+I'm a **B.Tech Computer Science Engineering student at Techno India NJR Institute of Technology**, expected to graduate in **May 2027**. I build full-stack applications and AI-powered software, with a particular interest in Python development, machine learning, Generative AI, and multi-agent systems.
 
-- **Currently building:** AgentFlow AI, a multi-agent orchestration platform.
-- **Project interests:** LLM applications, AI agents, document intelligence, and data automation.
-- **Technical focus:** Python, SQL, Machine Learning, LLM integration, REST APIs, and databases.
-- **Open to:** Relevant internships, entry-level opportunities, and meaningful collaborations.
+I enjoy taking ideas from problem definition to working applications—designing interfaces, building APIs, integrating databases, and experimenting with AI-assisted automation.
 
----
+- 🎓 **Education:** B.Tech, Computer Science Engineering · 2023–2027
+- 🧠 **Focus areas:** Python, AI/ML, LLM applications, multi-agent systems, and full-stack development
+- 🛠️ **Currently building:** AgentFlow AI and practical AI-powered applications
+- 🤝 **Interested in:** Software engineering, AI/ML, and data-focused internship opportunities
 
-## Technology Stack
+## 🧰 Technical Skills
 
-<div align="center">
+| Category | Skills |
+|---|---|
+| Programming | Python, JavaScript, C++, SQL |
+| Frontend | HTML5, CSS3, Tailwind CSS, React.js |
+| Backend | Node.js, Express.js, Flask, REST APIs |
+| Databases | MongoDB, MySQL |
+| AI & Data | NumPy, Pandas, Scikit-learn, machine learning fundamentals |
+| Core CS | Data Structures & Algorithms, OOP, DBMS |
+| Developer Tools | Git, GitHub, VS Code, Postman, Jupyter Notebook |
+| Currently exploring | TensorFlow, PyTorch, Docker, and cloud fundamentals |
 
-**Languages**
-  
-<img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Python, JavaScript, HTML, CSS" />
+## 🚀 Featured Projects
 
-**Data Science & Machine Learning**
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-
-**Backend, Databases & Developer Tools**
-
-<img src="https://skillicons.dev/icons?i=flask,react,mysql,mongodb,git,github,vscode" alt="Flask, React, MySQL, MongoDB, Git, GitHub, VS Code" />
-
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-
-</div>
-
----
-
-## Featured Projects
-
-| Project | Overview | Technologies | Repository |
+| Project | What it does | Stack | Links |
 |---|---|---|---|
-| **AgentFlow AI** | Multi-agent workflow with supervisor planning, parallel researchers, analysis, report writing, and bounded review. | Python, FastAPI, AsyncIO, Pydantic, ChromaDB, React | [View project](https://github.com/mrdebug0/Multi-Agent-Ai-Platform) |
-| **AI News Aggregator** | Collects AI updates, extracts and deduplicates content, ranks stories with Gemini, and sends an HTML newsletter. | Python, Gemini, PostgreSQL, SQLAlchemy, Docker | [View project](https://github.com/mrdebug0/Ai_News_aggregator) |
-| **LeadgerX** | Business ledger and AI document-processing platform for invoice extraction, customer accounts, transactions, and payment tracking. | TypeScript, React, Node.js, SQLite, Gemini | [View project](https://github.com/mrdebug0/LeadgerX) |
-| **PDBOT — PDF Chatbot** | PDF question-answering application using document text extraction and LLM-powered responses. | Python, Flask, PyPDF2, OpenRouter | [View project](https://github.com/mrdebug0/PDF_ChatBot) |
-| **Personal Portfolio** | Responsive portfolio website for projects, skills, and professional information. | React, Vite, Tailwind CSS | [Live portfolio](https://mrdebug0.github.io/Portfolio/) · [Source](https://github.com/mrdebug0/Portfolio) |
+| **AgentFlow AI** | Orchestrates specialized agents for parallel research, analysis, report writing, and quality review. | Python, FastAPI, AsyncIO, Pydantic, SQLAlchemy, ChromaDB, React | [Repository](https://github.com/mrdebug0/Multi-Agent-Ai-Platform) |
+| **LeadgerX** | AI-assisted bill extraction and business ledger for customer records, inventory, transactions, payment dues, and summaries. | React, TypeScript, Node.js, SQLite, Gemini | [Live demo](https://mrdebug0.github.io/LeadgerX/) · [Repository](https://github.com/mrdebug0/LeadgerX) |
+| **AI News Aggregator** | Collects AI updates, deduplicates content, ranks stories with Gemini, and sends a curated email newsletter. | Python, PostgreSQL, SQLAlchemy, Gemini, Docker | [Repository](https://github.com/mrdebug0/Ai_News_aggregator) |
+| **PDBOT — PDF Chatbot** | Lets users upload PDF documents and ask questions using document context and an LLM. | Python, Flask, PyPDF2, OpenRouter | [Repository](https://github.com/mrdebug0/PDF_ChatBot) |
+| **Developer Portfolio** | Responsive portfolio showcasing selected projects, technical skills, and background. | React, Vite, Tailwind CSS | [Live site](https://mrdebug0.github.io/Portfolio/) · [Repository](https://github.com/mrdebug0/Portfolio) |
 
----
+## 🧪 Experience & Learning
 
-## GitHub Overview
+- **ShadowFox — Web Development Internship (Remote, 2024):** Worked on frontend development tasks and responsive web interfaces.
+- **IBM SkillsBuild & CSRBOX — Cybersecurity Fundamentals (2024):** Completed a two-week academic program covering cybersecurity principles and digital security practices.
+- **Deloitte Australia Data Analytics Job Simulation — Forage (2024):** Completed a virtual simulation focused on data interpretation, visualization, and business insights.
+- **College hackathons & technical events (2025):** Participated in development-focused technical competitions at Techno India NJR.
+
+## 📚 Education
+
+**Techno India NJR Institute of Technology, Udaipur**  
+Bachelor of Technology (B.Tech), Computer Science Engineering  
+Expected graduation: **May 2027**
+
+## 📊 GitHub Activity
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=mrdebug0&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics" />
@@ -79,12 +69,17 @@ I'm a **Computer Science Engineering student (2027)** focused on Python developm
   <img src="https://streak-stats.demolab.com?user=mrdebug0&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 </div>
 
----
+## 📫 Connect
 
-## Contact
-
+- **Email:** prashantmenaria77@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/prashant-menaria-43a7b4320/
 - **Portfolio:** https://mrdebug0.github.io/Portfolio/
 - **GitHub:** https://github.com/mrdebug0
-- **Email:** prashantmenaria77@gmail.com
 
+---
+
+<div align="center">
+
+*Always learning. Always building.*
+
+</div>
