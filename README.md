@@ -60,17 +60,6 @@ I am a **B.Tech Computer Science Engineering** undergraduate at **Techno India N
 
 ---
 
-## GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mrdebug0&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=FF6B5B&icon_color=FF6B5B" alt="Prashant Menaria GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrdebug0&layout=compact&hide_border=true&theme=transparent&title_color=FF6B5B" alt="Top languages" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=mrdebug0&hide_border=true&theme=transparent&ring=FF6B5B&fire=FF6B5B&currStreakLabel=FF6B5B" alt="GitHub contribution streak" />
-</div>
-
----
-
 <div align="center">
 
 **[Portfolio](https://mrdebug0.github.io/Portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/prashant-menaria-43a7b4320/)** · **[GitHub](https://github.com/mrdebug0)** · **prashantmenaria77@gmail.com**
